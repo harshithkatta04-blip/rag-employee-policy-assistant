@@ -1,0 +1,4 @@
+config,n_test,accuracy_pct,answerable_accuracy_pct,unanswerable_accuracy_pct,coverage_pct,request_errors,unsupported_claim_pct_successful,mean_latency_s_successful,citation_supported_pct_scored,n_citation_scores
+small_alone,45,8.88888888888889,0.0,80.0,100.0,0,42.22222222222222,1.672567094222192,,0
+small_rag,45,73.33333333333333,80.0,20.0,100.0,0,20.0,0.6900212042888951,0.0,44
+large_alone,45,11.11111111111111,0.0,100.0,100.0,0,0.0,0.6917060371777451,,0

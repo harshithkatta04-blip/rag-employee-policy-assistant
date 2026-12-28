@@ -1,0 +1,621 @@
+[
+  {
+    "qid": "DEV-01",
+    "question": "How many casual leave days does an employee receive each calendar year?",
+    "reference_answer": "Employees receive 12 casual leave days per calendar year.",
+    "source_ids": [
+      "SYN-01"
+    ],
+    "answerable": true,
+    "kind": "direct_fact",
+    "split": "dev"
+  },
+  {
+    "qid": "DEV-02",
+    "question": "How many days of sick leave are provided annually?",
+    "reference_answer": "Employees receive 10 sick leave days per calendar year.",
+    "source_ids": [
+      "SYN-01"
+    ],
+    "answerable": true,
+    "kind": "direct_fact",
+    "split": "dev"
+  },
+  {
+    "qid": "DEV-03",
+    "question": "How far in advance must planned leave normally be requested?",
+    "reference_answer": "Planned leave must be requested at least 3 working days in advance through the HR portal.",
+    "source_ids": [
+      "SYN-01"
+    ],
+    "answerable": true,
+    "kind": "procedure",
+    "split": "dev"
+  },
+  {
+    "qid": "DEV-04",
+    "question": "What approval is needed for leave lasting more than three consecutive working days?",
+    "reference_answer": "Leave exceeding 3 consecutive working days requires HR approval, in addition to the normal manager review/approval process.",
+    "source_ids": [
+      "SYN-01"
+    ],
+    "answerable": true,
+    "kind": "exception",
+    "split": "dev"
+  },
+  {
+    "qid": "DEV-05",
+    "question": "What is the standard office schedule and how many working hours must employees complete?",
+    "reference_answer": "Standard office hours are 9:00 AM to 6:00 PM, with a one-hour lunch break; employees must complete 8 working hours daily.",
+    "source_ids": [
+      "SYN-04"
+    ],
+    "answerable": true,
+    "kind": "direct_fact",
+    "split": "dev"
+  },
+  {
+    "qid": "DEV-06",
+    "question": "What should an employee do if they suspect their password has been compromised?",
+    "reference_answer": "They must change the password immediately and report suspicious login activity to IT Security.",
+    "source_ids": [
+      "SYN-05"
+    ],
+    "answerable": true,
+    "kind": "procedure",
+    "split": "dev"
+  },
+  {
+    "qid": "DEV-07",
+    "question": "How long are backup records retained?",
+    "reference_answer": "Backup records must be retained for at least 90 days.",
+    "source_ids": [
+      "SYN-06"
+    ],
+    "answerable": true,
+    "kind": "direct_fact",
+    "split": "dev"
+  },
+  {
+    "qid": "DEV-08",
+    "question": "How does an employee request new software to be installed?",
+    "reference_answer": "The employee submits a request through the IT service portal, includes the software name, business purpose and required duration, obtains manager approval, and waits for IT review and approval before installation.",
+    "source_ids": [
+      "SYN-07"
+    ],
+    "answerable": true,
+    "kind": "procedure",
+    "split": "dev"
+  },
+  {
+    "qid": "DEV-09",
+    "question": "How quickly must the security team acknowledge a critical incident?",
+    "reference_answer": "Critical incidents must be acknowledged within 30 minutes.",
+    "source_ids": [
+      "SYN-08"
+    ],
+    "answerable": true,
+    "kind": "direct_fact",
+    "split": "dev"
+  },
+  {
+    "qid": "DEV-10",
+    "question": "What is the normal hotel accommodation limit for domestic travel?",
+    "reference_answer": "Domestic hotel accommodation should normally not exceed ₹4,000 per night. A higher amount requires department head approval.",
+    "source_ids": [
+      "SYN-11"
+    ],
+    "answerable": true,
+    "kind": "direct_fact",
+    "split": "dev"
+  },
+  {
+    "qid": "DEV-11",
+    "question": "An employee travels for work and incurs local travel expenses. What daily expense limit applies, and how soon must the claim be submitted?",
+    "reference_answer": "Local business travel expenses up to ₹1,500 per day may be claimed with supporting receipts. The expense claim must be submitted within 15 calendar days of the expense.",
+    "source_ids": [
+      "SYN-10"
+    ],
+    "answerable": true,
+    "kind": "multiple_passage",
+    "split": "dev"
+  },
+  {
+    "qid": "DEV-12",
+    "question": "How many paid parental leave days does Apex Technologies provide?",
+    "reference_answer": "The policy collection does not specify a parental leave entitlement.",
+    "source_ids": [],
+    "answerable": false,
+    "kind": "unanswerable",
+    "split": "dev"
+  },
+  {
+    "qid": "TEST-01",
+    "question": "How many earned leave days are granted per calendar year?",
+    "reference_answer": "Employees receive 18 earned leave days per calendar year.",
+    "source_ids": [
+      "SYN-01"
+    ],
+    "answerable": true,
+    "kind": "direct_fact",
+    "split": "test"
+  },
+  {
+    "qid": "TEST-02",
+    "question": "What is the maximum number of earned leave days that may be carried forward?",
+    "reference_answer": "A maximum of 10 unused earned leave days may be carried forward.",
+    "source_ids": [
+      "SYN-01"
+    ],
+    "answerable": true,
+    "kind": "direct_fact",
+    "split": "test"
+  },
+  {
+    "qid": "TEST-03",
+    "question": "Can casual leave be carried into the next calendar year?",
+    "reference_answer": "No. Casual leave cannot be carried forward to the next calendar year.",
+    "source_ids": [
+      "SYN-01"
+    ],
+    "answerable": true,
+    "kind": "exception",
+    "split": "test"
+  },
+  {
+    "qid": "TEST-04",
+    "question": "When should an employee report a dispute about their leave balance?",
+    "reference_answer": "The employee must report a leave-balance dispute to HR within 5 working days.",
+    "source_ids": [
+      "SYN-01"
+    ],
+    "answerable": true,
+    "kind": "procedure",
+    "split": "test"
+  },
+  {
+    "qid": "TEST-05",
+    "question": "What is the maximum vendor gift value an employee may accept without written approval?",
+    "reference_answer": "Employees must not accept vendor gifts worth more than ₹5,000 without written approval.",
+    "source_ids": [
+      "SYN-02"
+    ],
+    "answerable": true,
+    "kind": "direct_fact",
+    "split": "test"
+  },
+  {
+    "qid": "TEST-06",
+    "question": "Within what time must HR acknowledge a formal misconduct complaint?",
+    "reference_answer": "HR must acknowledge formal complaints within 2 working days.",
+    "source_ids": [
+      "SYN-02"
+    ],
+    "answerable": true,
+    "kind": "procedure",
+    "split": "test"
+  },
+  {
+    "qid": "TEST-07",
+    "question": "How long should a normal misconduct investigation take?",
+    "reference_answer": "Investigations should normally be completed within 15 working days.",
+    "source_ids": [
+      "SYN-02"
+    ],
+    "answerable": true,
+    "kind": "direct_fact",
+    "split": "test"
+  },
+  {
+    "qid": "TEST-08",
+    "question": "During which months are formal performance reviews conducted?",
+    "reference_answer": "Formal performance reviews are conducted in June and December.",
+    "source_ids": [
+      "SYN-03"
+    ],
+    "answerable": true,
+    "kind": "direct_fact",
+    "split": "test"
+  },
+  {
+    "qid": "TEST-09",
+    "question": "What performance score is classified as Needs Improvement?",
+    "reference_answer": "A score below 60% is classified as Needs Improvement.",
+    "source_ids": [
+      "SYN-03"
+    ],
+    "answerable": true,
+    "kind": "direct_fact",
+    "split": "test"
+  },
+  {
+    "qid": "TEST-10",
+    "question": "How long does a standard Performance Improvement Plan last, and how often is progress reviewed?",
+    "reference_answer": "A standard PIP lasts 60 calendar days, with progress reviews every 15 days.",
+    "source_ids": [
+      "SYN-03"
+    ],
+    "answerable": true,
+    "kind": "procedure",
+    "split": "test"
+  },
+  {
+    "qid": "TEST-11",
+    "question": "How soon must an employee request an attendance correction?",
+    "reference_answer": "Attendance corrections must be requested within 3 working days.",
+    "source_ids": [
+      "SYN-04"
+    ],
+    "answerable": true,
+    "kind": "direct_fact",
+    "split": "test"
+  },
+  {
+    "qid": "TEST-12",
+    "question": "What happens after an employee has three late arrivals in one month?",
+    "reference_answer": "Three late arrivals within one month require a discussion with the manager.",
+    "source_ids": [
+      "SYN-04"
+    ],
+    "answerable": true,
+    "kind": "exception",
+    "split": "test"
+  },
+  {
+    "qid": "TEST-13",
+    "question": "What must an employee do if they arrive more than 15 minutes late?",
+    "reference_answer": "The employee must notify their manager.",
+    "source_ids": [
+      "SYN-04"
+    ],
+    "answerable": true,
+    "kind": "procedure",
+    "split": "test"
+  },
+  {
+    "qid": "TEST-14",
+    "question": "What is the minimum password length?",
+    "reference_answer": "Passwords must contain at least 12 characters.",
+    "source_ids": [
+      "SYN-05"
+    ],
+    "answerable": true,
+    "kind": "direct_fact",
+    "split": "test"
+  },
+  {
+    "qid": "TEST-15",
+    "question": "Which four information classification categories does the company use?",
+    "reference_answer": "The categories are Public, Internal, Confidential and Restricted.",
+    "source_ids": [
+      "SYN-05"
+    ],
+    "answerable": true,
+    "kind": "direct_fact",
+    "split": "test"
+  },
+  {
+    "qid": "TEST-16",
+    "question": "Can Restricted information be sent to a personal email account?",
+    "reference_answer": "No. Restricted information must not be sent to personal email accounts.",
+    "source_ids": [
+      "SYN-05"
+    ],
+    "answerable": true,
+    "kind": "exception",
+    "split": "test"
+  },
+  {
+    "qid": "TEST-17",
+    "question": "How many previous passwords must not be reused?",
+    "reference_answer": "Employees must not reuse their previous 5 passwords.",
+    "source_ids": [
+      "SYN-05"
+    ],
+    "answerable": true,
+    "kind": "direct_fact",
+    "split": "test"
+  },
+  {
+    "qid": "TEST-18",
+    "question": "On which day must weekly full backups be performed?",
+    "reference_answer": "Weekly full backups must be performed every Sunday.",
+    "source_ids": [
+      "SYN-06"
+    ],
+    "answerable": true,
+    "kind": "direct_fact",
+    "split": "test"
+  },
+  {
+    "qid": "TEST-19",
+    "question": "What is the target recovery time for critical systems?",
+    "reference_answer": "The target recovery time for critical systems is 4 hours.",
+    "source_ids": [
+      "SYN-06"
+    ],
+    "answerable": true,
+    "kind": "direct_fact",
+    "split": "test"
+  },
+  {
+    "qid": "TEST-20",
+    "question": "How frequently must backup restoration tests be conducted?",
+    "reference_answer": "Backup restoration tests must be conducted quarterly.",
+    "source_ids": [
+      "SYN-06"
+    ],
+    "answerable": true,
+    "kind": "direct_fact",
+    "split": "test"
+  },
+  {
+    "qid": "TEST-21",
+    "question": "Who must approve recovery activities before production data is restored?",
+    "reference_answer": "Recovery activities must be approved by the system owner.",
+    "source_ids": [
+      "SYN-06"
+    ],
+    "answerable": true,
+    "kind": "procedure",
+    "split": "test"
+  },
+  {
+    "qid": "TEST-22",
+    "question": "Within how many working days should a standard software installation request be reviewed?",
+    "reference_answer": "Standard installation requests must be reviewed within 2 working days.",
+    "source_ids": [
+      "SYN-07"
+    ],
+    "answerable": true,
+    "kind": "direct_fact",
+    "split": "test"
+  },
+  {
+    "qid": "TEST-23",
+    "question": "What approval is needed for an emergency software installation?",
+    "reference_answer": "Emergency installation requires IT Manager approval, and it must be documented within one working day.",
+    "source_ids": [
+      "SYN-07"
+    ],
+    "answerable": true,
+    "kind": "exception",
+    "split": "test"
+  },
+  {
+    "qid": "TEST-24",
+    "question": "What must happen before open-source software is installed?",
+    "reference_answer": "Open-source software must undergo the required security and license review; employees must wait for approval before installation.",
+    "source_ids": [
+      "SYN-07"
+    ],
+    "answerable": true,
+    "kind": "procedure",
+    "split": "test"
+  },
+  {
+    "qid": "TEST-25",
+    "question": "What information should an employee include when reporting a security incident?",
+    "reference_answer": "The report must include the date and approximate time and should describe the affected device or system. Relevant screenshots or evidence should be provided when available.",
+    "source_ids": [
+      "SYN-08"
+    ],
+    "answerable": true,
+    "kind": "procedure",
+    "split": "test"
+  },
+  {
+    "qid": "TEST-26",
+    "question": "What should employees do with potential evidence during a security incident?",
+    "reference_answer": "Employees must not delete or modify potential evidence; IT must preserve relevant incident evidence.",
+    "source_ids": [
+      "SYN-08"
+    ],
+    "answerable": true,
+    "kind": "procedure",
+    "split": "test"
+  },
+  {
+    "qid": "TEST-27",
+    "question": "What may the company do to a compromised account during incident response?",
+    "reference_answer": "The compromised account may be temporarily disabled.",
+    "source_ids": [
+      "SYN-08"
+    ],
+    "answerable": true,
+    "kind": "exception",
+    "split": "test"
+  },
+  {
+    "qid": "TEST-28",
+    "question": "To whom should a data subject request be forwarded?",
+    "reference_answer": "It must be forwarded to the Data Protection Officer.",
+    "source_ids": [
+      "SYN-09"
+    ],
+    "answerable": true,
+    "kind": "procedure",
+    "split": "test"
+  },
+  {
+    "qid": "TEST-29",
+    "question": "How often must employees complete data protection training?",
+    "reference_answer": "Data protection training must be completed annually.",
+    "source_ids": [
+      "SYN-09"
+    ],
+    "answerable": true,
+    "kind": "direct_fact",
+    "split": "test"
+  },
+  {
+    "qid": "TEST-30",
+    "question": "Can an employee upload confidential information to an unapproved cloud service?",
+    "reference_answer": "No. Employees must not upload confidential information to unauthorized cloud services.",
+    "source_ids": [
+      "SYN-09"
+    ],
+    "answerable": true,
+    "kind": "exception",
+    "split": "test"
+  },
+  {
+    "qid": "TEST-31",
+    "question": "What is the normal processing time for an approved expense claim?",
+    "reference_answer": "Approved claims are normally processed within 10 working days.",
+    "source_ids": [
+      "SYN-10"
+    ],
+    "answerable": true,
+    "kind": "procedure",
+    "split": "test"
+  },
+  {
+    "qid": "TEST-32",
+    "question": "What approval is required when an expense claim has no receipt?",
+    "reference_answer": "A missing receipt requires a written explanation, and the claim requires Finance Manager approval.",
+    "source_ids": [
+      "SYN-10"
+    ],
+    "answerable": true,
+    "kind": "exception",
+    "split": "test"
+  },
+  {
+    "qid": "TEST-33",
+    "question": "How much may be claimed for local business travel expenses per day under the stated limit?",
+    "reference_answer": "Up to ₹1,500 per day may be claimed with supporting receipts.",
+    "source_ids": [
+      "SYN-10"
+    ],
+    "answerable": true,
+    "kind": "direct_fact",
+    "split": "test"
+  },
+  {
+    "qid": "TEST-34",
+    "question": "Which domestic air travel class is the standard option?",
+    "reference_answer": "Economy class is the standard option for domestic air travel.",
+    "source_ids": [
+      "SYN-11"
+    ],
+    "answerable": true,
+    "kind": "direct_fact",
+    "split": "test"
+  },
+  {
+    "qid": "TEST-35",
+    "question": "Who must approve domestic hotel accommodation costing more than ₹4,000 per night?",
+    "reference_answer": "The department head must approve accommodation above ₹4,000 per night.",
+    "source_ids": [
+      "SYN-11"
+    ],
+    "answerable": true,
+    "kind": "exception",
+    "split": "test"
+  },
+  {
+    "qid": "TEST-36",
+    "question": "By when must travel claims be submitted after an employee returns?",
+    "reference_answer": "Travel claims must be submitted within 15 calendar days after returning.",
+    "source_ids": [
+      "SYN-11"
+    ],
+    "answerable": true,
+    "kind": "procedure",
+    "split": "test"
+  },
+  {
+    "qid": "TEST-37",
+    "question": "Within how many working days must Finance review an invoice?",
+    "reference_answer": "Invoices must be reviewed within 5 working days of receipt.",
+    "source_ids": [
+      "SYN-12"
+    ],
+    "answerable": true,
+    "kind": "direct_fact",
+    "split": "test"
+  },
+  {
+    "qid": "TEST-38",
+    "question": "What approval is required for a vendor payment above ₹1,00,000?",
+    "reference_answer": "Payments above ₹1,00,000 require Finance Head approval.",
+    "source_ids": [
+      "SYN-12"
+    ],
+    "answerable": true,
+    "kind": "exception",
+    "split": "test"
+  },
+  {
+    "qid": "TEST-39",
+    "question": "An employee needs to install software to handle Confidential information. What approvals or safeguards are relevant before installation and use?",
+    "reference_answer": "The employee must submit a software request through the IT service portal with its business purpose and obtain manager approval. IT checks compatibility, licensing and security as necessary, and the employee must wait for approval before installation. Confidential files must be stored in approved company systems, and sensitive files must be encrypted during approved transfers.",
+    "source_ids": [
+      "SYN-05",
+      "SYN-07"
+    ],
+    "answerable": true,
+    "kind": "multiple_passage",
+    "split": "test"
+  },
+  {
+    "qid": "TEST-40",
+    "question": "What is the company's annual bonus percentage for employees rated Outstanding?",
+    "reference_answer": "The policy collection does not specify an annual bonus percentage or bonus formula.",
+    "source_ids": [],
+    "answerable": false,
+    "kind": "unanswerable",
+    "split": "test"
+  },
+  {
+    "qid": "TEST-41",
+    "question": "How many days of paid maternity leave are available?",
+    "reference_answer": "The policy collection does not specify a maternity leave entitlement.",
+    "source_ids": [],
+    "answerable": false,
+    "kind": "unanswerable",
+    "split": "test"
+  },
+  {
+    "qid": "TEST-42",
+    "question": "Which specific cloud provider does Apex Technologies use for its backups?",
+    "reference_answer": "The policy collection does not identify a cloud provider or backup vendor.",
+    "source_ids": [],
+    "answerable": false,
+    "kind": "unanswerable",
+    "split": "test"
+  },
+  {
+    "qid": "TEST-43",
+    "question": "What is the name and phone number of the emergency security contact?",
+    "reference_answer": "The policy collection does not provide a named emergency security contact or phone number.",
+    "source_ids": [],
+    "answerable": false,
+    "kind": "unanswerable",
+    "split": "test"
+  },
+  {
+    "qid": "TEST-44",
+    "question": "How many years must employee personal data be retained after resignation?",
+    "reference_answer": "The policy collection refers to approved retention schedules but does not state a specific number of years after resignation.",
+    "source_ids": [
+      "SYN-09"
+    ],
+    "answerable": false,
+    "kind": "unanswerable",
+    "split": "test"
+  },
+  {
+    "qid": "TEST-45",
+    "question": "An employee reports a suspected personal data leak involving a company account. Which policies describe the reporting and response expectations?",
+    "reference_answer": "The employee must report suspected data leakage immediately as a security incident. Incidents are reported through the IT security portal or emergency contact; IT/security classifies and investigates the incident, preserves evidence, and may isolate affected systems or disable compromised accounts. Suspected personal data breaches must also be reported immediately, and the Data Protection Officer reviews reported data protection incidents.",
+    "source_ids": [
+      "SYN-08",
+      "SYN-09"
+    ],
+    "answerable": true,
+    "kind": "multiple_passage",
+    "split": "test"
+  }
+]
